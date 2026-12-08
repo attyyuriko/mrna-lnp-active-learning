@@ -120,6 +120,8 @@ OOF TreeSHAP revealed that **98.9%** of predictive attribution stems from ioniza
 * **Structural Alert:** `MorganCnt_305` (Negative) is depleted ~14-fold in Top-5% formulations (0.01 vs. 0.14), flagging a motif to avoid during synthesis.
 
 ---
+![Figure 3S: Top-4 SHAP Dependence Plots](figures/fig3s_shap_dependence_top4.png)
+---
 
 ## 4. Limitations & Future Work
 
