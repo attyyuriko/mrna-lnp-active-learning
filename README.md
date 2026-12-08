@@ -26,7 +26,7 @@ This project establishes an end-to-end, leak-free computational framework that (
 ## 2. Methods
 
 ### 2.1 Dataset Curation & Feature Engineering (`01_data_cleaning.ipynb`)
-* **Dataset & Cohort Selection:** Derived from the Lipid Nanoparticle Database (LNPDB; 19,528 formulations across 42 studies), we extracted $N = 3,856$ mRNA-FLuc LNP formulations evaluated specifically in HeLa cells to eliminate cross-species, cargo-type, and cell-line confounding, applying study-wise standardized expression targets ($y$) to normalize inter-study luminescence scales.
+* **Dataset & Cohort Selection:** Derived from the Lipid Nanoparticle Database (LNPDB; 19,528 formulations across 42 studies), we extracted $N = 3,856$ mRNA-FLuc LNP formulations evaluated specifically in HeLa cells to eliminate cross-species, cargo-type, and cell-line confounding, applying study-wise standardized expression targets ($y$) to normalize inter-study luminescence scales. Source data were obtained from the Lipid Nanoparticle Database (Collins et al., *Nature Communications*, 2026; DOI: `10.1038/s41467-026-68818-1`).
 * **Study Balancing:** Inverse square-root sample weighting ($w_i \propto 1/\sqrt{N_{\text{study}}}$, normalized to mean = 1.0000) prevents large combinatorial libraries from dominating model training.
 * **Feature Matrix (`X_enh`, 1,216 dimensions, 0 NaNs):**
   * **Formulation & Dose (10):** Molar ratios (IL, helper lipid, cholesterol, PEG-lipid), IL/mRNA mass ratio, mRNA dose, and inter-lipid ratios.
