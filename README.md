@@ -4,6 +4,9 @@
 **Repository:** `attyyuriko/mrna-lnp-active-learning`
 
 ---
+## Overview
+
+This repository implements active learning and domain-shift evaluation workflows for mRNA-loaded lipid nanoparticle (mRNA-LNP) formulation datasets. In drug discovery and molecular modeling, predictive models frequently encounter out-of-distribution chemical or formulation spaces—novel structures or compositions far removed from training data—where predictive reliability is critical. Unlike small-molecule drugs, an LNP is a multi-component system assembled from several lipid constituents (such as ionizable lipids, cholesterol, helper phospholipids, and PEG-lipids) in varying molar ratios. Because delivery efficiency depends on both these multi-component combinations and experimental conditions that vary across settings, mRNA-LNP formulations serve as a rich benchmark for evaluating distribution shifts. This project investigates how molecular representations, uncertainty-aware sampling, and domain-adaptation strategies improve model generalization and sample efficiency under such shifts.
 
 ## Abstract
 
